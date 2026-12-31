@@ -17,8 +17,8 @@ NOT VIEW solves this problem simply and privately using the smartphone you alrea
 ## Key Features
 
 * **Instant Auto-Connect:** Just open both apps on the same Wi-Fi or mobile hotspot—they find each other automatically.
-* **Minimize Screen (`Win + D`):** Instantly hides all open windows the moment movement is detected.
-* **Private Notification:** Get a clean corner popup and a soft alert sound on your PC (you can turn either or both options on/off).
+* **Minimize Screen:** Instantly hides all open windows the moment movement is detected.
+* **Private Notification:** get alert sound on your PC (you can turn either or both options on/off).
 * **Works With Screen Off:** Keeps protecting your privacy even when your phone screen is locked.
 * **100% Offline & Local:** Works strictly on your local network. Zero data is ever sent to the internet.
 
