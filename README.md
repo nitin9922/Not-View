@@ -80,4 +80,4 @@ Because NOT VIEW is built by an independent developer and not published through 
 
 If you found this project helpful, feel free to star the repository and connect with me:
 
-* **Follow Developer:** https://instagram.com/samath_shriwastao .
+* **Follow Developer:** https://www.instagram.com/samarth_shriwastao/
