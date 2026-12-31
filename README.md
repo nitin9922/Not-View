@@ -21,7 +21,6 @@ NOT VIEW solves this problem simply and privately using the smartphone you alrea
 * **Private Notification:** Get a clean corner popup and a soft alert sound on your PC (you can turn either or both options on/off).
 * **Works With Screen Off:** Keeps protecting your privacy even when your phone screen is locked.
 * **100% Offline & Local:** Works strictly on your local network. Zero data is ever sent to the internet.
-* **Clean, Minimal Design:** Simple black-and-white interface that anyone can understand and use in seconds.
 
 ---
 
@@ -81,4 +80,4 @@ Because NOT VIEW is built by an independent developer and not published through 
 
 If you found this project helpful, feel free to star the repository and connect with me:
 
-* **Follow Developer:** [Add Your Instagram / YouTube / LinkedIn Link Here](https://your-link-here.com)
+* **Follow Developer:** https://instagram/samath_shriwastao.com .
